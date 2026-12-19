@@ -22,6 +22,7 @@ public class BayKhomMenu {
                 return new ImageIcon(f.getAbsolutePath()).getImage();
             }
         }
+        
         URL res = BayKhomMenu.class.getResource("/assets/menu_bg.jpg");
         if (res != null) {
             return new ImageIcon(res).getImage();
